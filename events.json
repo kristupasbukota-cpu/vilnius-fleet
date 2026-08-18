@@ -1,0 +1,902 @@
+[
+ {
+  "utc": "2026-12-04T16:40:17+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-04T16:55:21+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-04T17:10:48+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-04T17:26:08+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-04T17:41:27+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-04T17:56:43+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-04T18:11:53+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-04T18:27:08+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-04T18:42:38+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-04T18:58:08+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-04T19:13:08+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-04T19:28:18+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-04T19:43:48+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-04T19:59:08+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-04T20:14:38+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-04T20:29:48+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-04T20:44:50+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-04T21:00:08+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-04T21:15:38+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-04T21:31:08+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-04T21:46:17+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-04T22:01:38+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-04T22:17:08+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-04T22:32:38+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-04T22:47:43+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-04T23:02:49+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-04T23:17:58+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-04T23:33:08+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-04T23:48:08+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T00:03:15+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T00:18:38+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T00:33:40+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T00:48:43+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T01:03:50+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T01:18:50+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T01:33:54+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T01:48:57+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T02:03:58+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T02:19:08+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T02:34:12+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T02:49:13+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T03:04:15+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T03:19:25+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T03:34:25+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T03:49:48+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T04:05:03+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T04:20:08+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T04:35:38+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T04:50:42+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T05:05:44+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T05:20:46+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T05:35:51+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T05:50:52+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T06:06:08+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T06:21:38+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T06:37:08+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T06:52:08+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T07:07:15+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T07:22:38+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T07:38:08+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T07:53:08+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T08:08:12+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T08:23:30+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T08:38:44+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T08:53:58+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T09:09:08+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T09:24:08+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T09:39:24+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T09:54:48+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T10:10:08+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T10:25:09+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T10:40:19+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T10:55:20+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T11:10:48+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T11:26:08+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T11:41:38+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T11:56:46+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T12:12:08+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T12:27:21+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T12:42:48+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T12:57:56+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T13:13:08+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T13:28:13+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T13:43:38+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T13:59:00+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T14:14:08+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T14:29:38+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T14:44:45+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T14:59:45+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T15:14:50+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T15:30:08+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T15:45:38+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T16:00:38+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T16:16:08+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T16:31:29+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T16:46:58+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T17:02:08+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T17:17:08+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T17:32:38+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ },
+ {
+  "utc": "2026-12-05T17:47:51+00:00",
+  "state": "warn",
+  "codes": [
+   "weather_short"
+  ],
+  "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY",
+  "action": null
+ }
+]
