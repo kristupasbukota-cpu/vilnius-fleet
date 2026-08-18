@@ -1,0 +1,30 @@
+{
+ "utc": "2027-01-02T11:43:42+00:00",
+ "state": "ok",
+ "checks": [
+  {
+   "level": "ok",
+   "code": "all_clear",
+   "detail": "every check passed"
+  }
+ ],
+ "snapshots": 1178686,
+ "newest": "20270102T114330Z.csv.gz",
+ "newest_age_s": 2,
+ "rows_last": 373,
+ "empty_minutes": 0,
+ "feed_static": false,
+ "trip_share_pct": 99.7,
+ "weather_short": null,
+ "collector": "active",
+ "mem_available_mb": 358,
+ "disk_used_pct": 55,
+ "summary_age_h": 11.1,
+ "gtfs_checked_days_ago": 0.5,
+ "gtfs_match_pct": 100.0,
+ "gtfs_versions": 117,
+ "unpushed": false,
+ "github_ahead": false,
+ "uptime": "up 2 weeks, 5 days, 15 hours, 26 minutes",
+ "action": null
+}
