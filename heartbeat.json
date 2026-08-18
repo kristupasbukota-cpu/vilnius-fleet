@@ -1,0 +1,32 @@
+{
+ "utc": "2026-12-06T16:38:47+00:00",
+ "state": "warn",
+ "checks": [
+  {
+   "level": "warn",
+   "code": "weather_short",
+   "detail": "weather files short of 24 hours: 2026-12-02:1; refetch with weather.py --from DAY --to DAY"
+  }
+ ],
+ "snapshots": 958327,
+ "newest": "20261206T163843Z.csv.gz",
+ "newest_age_s": -4,
+ "rows_last": 375,
+ "empty_minutes": 0,
+ "feed_static": false,
+ "trip_share_pct": 86.2,
+ "weather_short": [
+  "2026-12-02:1"
+ ],
+ "collector": "active",
+ "mem_available_mb": 393,
+ "disk_used_pct": 44,
+ "summary_age_h": 16.0,
+ "gtfs_checked_days_ago": 2.7,
+ "gtfs_match_pct": 97.4,
+ "gtfs_versions": 94,
+ "unpushed": false,
+ "github_ahead": false,
+ "uptime": "up 5 weeks, 2 hours, 41 minutes",
+ "action": null
+}
