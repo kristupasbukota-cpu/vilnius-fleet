@@ -208,3 +208,16 @@ Added as each test is done. The hypotheses above are unchanged.
   parents' trips included, not pupils alone. No holiday timetable ran. The test week
   in the hypothesis above said 2 to 8 November; the plan fixed it as 3 to 6 November,
   since 2 November is a public holiday. See [school holiday](h8-school-holiday-2026-11-14.md).
+- **Rerun, 29 November: three months of data.** Every finding the public tables can test
+  was rerun on 18 August to 13 November against lines fixed on 14 November, judged on the
+  days after each published window. H3 and H4 stay refuted, H7 holds (39.7 vehicle-hours
+  on 31 lines), H1 stays inconclusive. H9 is not confirmed on the new days, a near miss
+  (1.06 s less, range touching zero). H8's placebo test fails: the week before the holiday,
+  27 to 30 October, would also have read "supported", with a fall of 3.6 s against the
+  holiday's 7.75 s. See [the rerun](rerun-full-archive-2026-11-29.md).
+- **Rerun part 2, 2 December.** H6 holds, only just (a 1-minute stand adds 1.39 points
+  against a line of 1.35; the 2-minute effect is gone). Route 61 direction 1 still leaves
+  early 22.6% of the time. H5's gain from even spacing holds (+0.58 minutes for express
+  passengers), but departures from the terminus are less even than published, +0.22
+  minutes against a ceiling of 0.2, so "buses leave the terminus evenly" no longer holds
+  as stated.

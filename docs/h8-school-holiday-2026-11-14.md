@@ -1,5 +1,7 @@
 # H8: the autumn morning step is the school run. Supported.
 
+> **29 November 2026:** rerun on three months of data. The H8 placebo test fails its pre-set line: the ordinary week of 27 to 30 October, just before the holiday, would also have read "supported" (fall +3.6 s). The holiday fall is still 2.1 times the largest placebo move. H8 now reads supported, with a failed placebo. See [the rerun](rerun-full-archive-2026-11-29.md).
+
 14 November 2026. The test fixed on 18 October in section 2 of
 [H8 groundwork](h8-groundwork-2026-10-18.md), run once, as registered.
 

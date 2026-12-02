@@ -1,5 +1,7 @@
 # Bus lanes, matched, and in the rain
 
+> **29 November 2026:** rerun on three months of data. H1 stays inconclusive. H9 is not confirmed on the days after 16 October: same size (1.06 s less), but with 27 wet hours the 95% range touches zero. See [the rerun](rerun-full-archive-2026-11-29.md).
+
 18 October 2026. The fourth and fifth tests of the [hypotheses](hypotheses-2026-10-04.md):
 H1, *inbound peak-hour bus lanes on the worst links would cut delay*, and H9, *bus lanes
 protect against rain*.
