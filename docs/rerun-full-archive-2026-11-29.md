@@ -1,16 +1,17 @@
-# Every finding again, on three months of data: part 1
+# Every finding again, on three months of data
 
 29 November 2026. Most of this project's findings were built on two to six weeks of
 data. By 13 November the archive held 88 days. This document reruns the findings that
 the public tables can test, on every day from 18 August to 13 November 2026, against
 pass and fail lines written down on 14 November, before any new result was looked at.
 
-**Result: nine of eleven hold. H9, lanes in the rain, is not confirmed on the new days,
-a near miss. The H8 placebo test fails its line: one ordinary week, the one just before
-the holiday, would have read "supported". H1 stays inconclusive, as expected.**
+**Result: nine of eleven hold in part 1. H9, lanes in the rain, is not confirmed on the
+new days, a near miss. The H8 placebo test fails its line: one ordinary week, the one just
+before the holiday, would have read "supported". H1 stays inconclusive, as expected.**
 
-Part 2, which needs tables built on the server (H5 even spacing, H6 terminal stand,
-route 61), has not been run yet.
+**Part 2, added 2 December: route 61 and H6 hold, H6 only just. H5's gain from even
+spacing holds, but its claim that buses leave the terminus evenly misses its line by a
+little.** See [part 2](#part-2-even-spacing-terminal-stands-route-61).
 
 ## How it was done
 
@@ -99,6 +100,40 @@ revisions, including a new version on 1 November. A finding that fails on them m
 changed with the season rather than been wrong in September. Eleven findings were tested
 at once, so one borderline miss by chance would not be surprising.
 
+## Part 2: even spacing, terminal stands, route 61
+
+Added 2 December 2026. These three need the departure and spacing tables, which are built
+on the server from the raw archive. Tables for the 38 working days not yet on GitHub were
+built on the server on the night of 30 November, and the analysis was run on 1 December
+with the same kit, the same repository commit and the same lines. The view held 52 days of
+departures (14 published, 38 new) and 48 of spacing (10 and 38). Every script exited
+without error. Judged on the new days only, 5 October to 13 November, 25 working days.
+
+| Finding | Published | New days | Line | Verdict |
+|---|---|---|---|---|
+| [H5 even spacing](even-spacing-2026-10-04.md), express | first stop +0.10 min; built up along the route +0.54; mean of five points +0.47 | first stop +0.22 [0.18, 0.27]; built up +0.48 [0.42, 0.54]; mean +0.58 [0.53, 0.62] | first stop under 0.2; build-up at least 0.27, range excluding zero; mean 0.24 to 0.94 | **Size holds; "even at the terminus" misses** |
+| [H6 terminal stand](terminal-stand-2026-10-04.md) | 1-min stand +2.7 points [+1.2, +3.7]; early about twice as often after 1 min or less | +1.39 points [+0.57, +2.06]; 3.3% after 1 min or less against 1.30% after 10 min or more (2.5 times) | at least +1.35 points, range excluding zero; at least 1.5 times | Holds, only just |
+| [Route 61](route-61-early-2026-10-02.md) | direction 1, 24% early | 22.6% of 888 departures; direction 0 2.3% | at least 12% | Holds |
+
+**H5.** The size of the prize is unchanged: perfect spacing would save an express
+passenger about 0.6 minutes, most of it built up along the route, and about twice that
+in the morning peak (+0.88 minutes at mid-route, 21%). Trunk lines are also as published:
+mean +0.30 minutes against +0.28. What moved is the first stop. Departures from the
+terminus were +0.10 minutes uneven on the published days and are +0.22 on the new ones,
+just over the 0.2 ceiling; trunk lines went from +0.07 to +0.24. That is about 13 seconds
+of waiting, small next to the build-up along the route, but by the rule fixed beforehand
+the claim that buses leave the terminus evenly no longer holds as stated. The conclusion
+that dispatching at the terminus would not fix the spacing is not affected.
+
+**H6.** The 1-minute stand still adds to the chance of leaving early, by 1.39 points,
+half the published 2.7, and just over its line. The published 2-minute effect (+1.6
+points) is gone on the new days: -0.16 [-1.12, +0.69]. The first trip out of the depot
+still leaves early 6.7% of the time (published 6.3%).
+
+**Route 61.** Direction 1 is still the worst route-direction in the city. Vehicle 7023
+ran it on 10 new days and left early twice in 170 departures; 7059 and 7020 left early on
+nearly a third of theirs.
+
 ## Rerunning it
 
 The kit is in `code/rerun-2026-11/`. From a fresh clone with `code/gtfs_rebuild.py` run:
@@ -109,4 +144,12 @@ python3 code/rerun-2026-11/build_view.py REPO VIEW
 python3 code/rerun-2026-11/rerun.py REPO VIEW RESULTS --only morning,h8_placebo,one_direction,bus_count,weather,roads,spare_time,lanes,lanes_checks
 ```
 
-About 35 minutes and 7.8 GB of memory.
+About 35 minutes and 7.8 GB of memory. Part 2 also needs the 38 days of departure and
+spacing tables that are not on GitHub, passed as a third argument to `build_view.py`:
+
+```
+python3 code/rerun-2026-11/build_view.py REPO VIEW2 TABLES
+python3 code/rerun-2026-11/rerun.py REPO VIEW2 RESULTS2 --only even_spacing_ends,even_spacing_points,terminal_stand,route_61
+```
+
+About 20 minutes.

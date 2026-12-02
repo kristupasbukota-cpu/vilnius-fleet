@@ -5,7 +5,7 @@ from the city's own live GPS feed. No survey, no press release, no operator
 dashboard. Every number here comes from the same file the JUDU journey planner
 reads, polled every 10 seconds since 15 August 2026 and kept.
 
-*Current as of 2 November 2026 (H8 result added 14 November, three-month rerun 29 November). The long account of how the instrument was built
+*Current as of 2 November 2026 (H8 result added 14 November, three-month rerun 29 November and 2 December). The long account of how the instrument was built
 and why is `docs/state-of-play-2026-08-18.md`; every finding, dated, is listed in
 `docs/README.md`.*
 
@@ -150,7 +150,9 @@ test was rerun on 18 August to 13 November, judged on the days after each publis
 against lines fixed beforehand. Roads not vehicles, the settled morning, lighter Fridays, the
 one-way morning, rain and H7 hold; H3 and H4 stay refuted; H1 stays inconclusive. H9 is a near
 miss, and the H8 placebo test fails: the week just before the holiday would also have read
-"supported", with a fall half the holiday's size ([rerun](docs/rerun-full-archive-2026-11-29.md)).
+"supported", with a fall half the holiday's size. Part 2 (2 December): route 61 and H6 hold,
+H6 only just; H5's gain from even spacing holds, but buses leave the terminus a little less
+evenly than published ([rerun](docs/rerun-full-archive-2026-11-29.md)).
 
 ---
 

@@ -12,4 +12,7 @@ Fixed on 14 November 2026, run on 28 to 29 November. Results: `docs/rerun-full-a
 | `self_test.py` | Checks the patched scripts give back the published output on the old dates. |
 
 Part 2 (H5, H6, route 61) needs departure and spacing tables for 38 more working days,
-built on the server: `rerun.py ... --only even_spacing_ends,even_spacing_points,terminal_stand,route_61`.
+built on the server and passed to `build_view.py` as a third argument (a folder of
+`dep-*.csv.xz` and `spacing-*.csv.xz`), then
+`rerun.py ... --only even_spacing_ends,even_spacing_points,terminal_stand,route_61`.
+Run on 1 December 2026; results in the same document.

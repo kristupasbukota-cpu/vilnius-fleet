@@ -28,6 +28,7 @@ other versions (`even_spacing_ends.py`, `terminal_stand.py`) read them from `gtf
 | [H8, school run plan](h8-groundwork-2026-10-18.md) | `python3 code/school_links.py analysis/h8/schools-vilnius-2026-10-18.csv OUT` | `analysis/trav-*`, `gtfs/gtfs-20261001.zip`, the school list | baseline only |
 | [H8, school holiday test](h8-school-holiday-2026-11-14.md) | `python3 code/h8_holiday_test.py` | `analysis/trav-*`, `weather/`, `analysis/h8/`, `gtfs/gtfs-20261101.zip` | about 10 s; prints every table in the document |
 | [Rerun on three months](rerun-full-archive-2026-11-29.md) | `python3 code/rerun-2026-11/build_view.py . VIEW` then `python3 code/rerun-2026-11/rerun.py . VIEW RESULTS --only morning,h8_placebo,one_direction,bus_count,weather,roads,spare_time,lanes,lanes_checks` | everything the scripts above read | about 35 min, 7.8 GB of memory |
+| [Rerun on three months](rerun-full-archive-2026-11-29.md), part 2 | `python3 code/rerun-2026-11/build_view.py . VIEW2 TABLES` then `python3 code/rerun-2026-11/rerun.py . VIEW2 RESULTS2 --only even_spacing_ends,even_spacing_points,terminal_stand,route_61` | as above, plus departure and spacing tables for 38 days built on the server (not on GitHub) | about 20 min |
 
 ## Tables built on the server
 
