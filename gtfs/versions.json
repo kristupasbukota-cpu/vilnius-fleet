@@ -972,26 +972,32 @@
    "stops": 1543,
    "bytes": 3380140,
    "replaced": "gtfs-20261129.zip"
+  },
+  {
+   "file": "gtfs.zip",
+   "fingerprint": "884c5569ed5b124a",
+   "downloaded": "2026-12-02T23:44:16+00:00",
+   "url": "https://www.stops.lt/vilnius/vilnius/gtfs.zip",
+   "trips": 20400,
+   "stop_times": 408858,
+   "stops": 1543,
+   "bytes": 3385155,
+   "replaced": "gtfs-20261201.zip"
   }
  ],
- "last_check": "2026-11-30T23:42:16+00:00",
- "last_change": "2026-11-30T23:42:16+00:00",
- "checks": 101,
+ "last_check": "2026-12-02T23:44:16+00:00",
+ "last_change": "2026-12-02T23:44:16+00:00",
+ "checks": 102,
  "failures": 0,
  "match": {
-  "snapshot": "20261130T215517Z.csv.gz",
-  "vehicles_with_trip": 151,
-  "matched": 149,
-  "rate": 98.7,
-  "known_trips": 94900,
+  "snapshot": "20261202T215750Z.csv.gz",
+  "vehicles_with_trip": 156,
+  "matched": 150,
+  "rate": 96.2,
+  "known_trips": 94935,
   "measured_minutes_back": 113
  },
  "match_history": [
-  {
-   "utc": "2026-09-26T23:44:51+00:00",
-   "rate": 99.4,
-   "vehicles": 157
-  },
   {
    "utc": "2026-10-04T10:18:20+00:00",
    "rate": 98.7,
@@ -1286,6 +1292,11 @@
    "utc": "2026-11-30T23:50:47+00:00",
    "rate": 98.7,
    "vehicles": 151
+  },
+  {
+   "utc": "2026-12-02T23:53:44+00:00",
+   "rate": 96.2,
+   "vehicles": 156
   }
  ],
  "notes": [
