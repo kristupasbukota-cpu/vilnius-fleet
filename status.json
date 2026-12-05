@@ -1,17 +1,17 @@
 {
- "generated_utc": "2026-12-04T00:46:19+00:00",
- "uptime": "up 4 weeks, 4 days, 10 hours, 49 minutes",
+ "generated_utc": "2026-12-05T00:44:52+00:00",
+ "uptime": "up 4 weeks, 5 days, 10 hours, 48 minutes",
  "collector": "active",
  "timer": "active",
- "snapshots": 935608,
+ "snapshots": 944138,
  "first": "20260815T000354Z.csv.gz",
- "newest": "20261204T004605Z.csv.gz",
- "disk": "/dev/mapper/ocivolume-root   83G   35G   48G  43% /",
- "memory_mb": "946 total, 307 available",
- "collector_failures": 121,
+ "newest": "20261205T004436Z.csv.gz",
+ "disk": "/dev/mapper/ocivolume-root   83G   36G   48G  43% /",
+ "memory_mb": "946 total, 332 available",
+ "collector_failures": 122,
  "log_tail": [
-  "2026-12-04T00:44:05+00:00 ok kept=6 skipped_dupes=0 rows~160 bytes=15931",
-  "2026-12-04T00:45:05+00:00 ok kept=6 skipped_dupes=0 rows~160 bytes=15918",
-  "2026-12-04T00:46:05+00:00 ok kept=6 skipped_dupes=0 rows~161 bytes=16010"
+  "2026-12-05T00:42:15+00:00 ok kept=6 skipped_dupes=0 rows~154 bytes=15681",
+  "2026-12-05T00:43:16+00:00 ok kept=6 skipped_dupes=0 rows~144 bytes=14776",
+  "2026-12-05T00:44:16+00:00 ok kept=6 skipped_dupes=0 rows~144 bytes=14765"
  ]
 }
