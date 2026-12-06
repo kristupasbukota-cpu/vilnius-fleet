@@ -1,0 +1,2 @@
+observationTimeUtc,airTemperature,feelsLikeTemperature,windSpeed,windGust,windDirection,cloudCover,seaLevelPressure,relativeHumidity,precipitation,snowDepth,conditionCode
+2026-12-06 00:00:00,-0.3,-3.7,2.8,4.6,182,100,1036.7,99,0,0,cloudy
