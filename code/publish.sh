@@ -72,7 +72,20 @@ if [ -n "$(git log --oneline HEAD..origin/main 2>/dev/null)" ]; then
       echo "deleted on GitHub, moved aside: $p"
     fi
   done
+  # 7 December 2026: the reset also threw away files already written into pub/ since
+  # the last push. weather.py writes yesterday's weather straight into pub/weather
+  # before this script runs, so after an edit on GitHub that day stayed at one hour
+  # (2 December). Set those files aside and put them back. README.md,
+  # STATE-OF-PLAY.md, docs/ and code/ are left out: they are handled above.
+  OURS=(. ':!README.md' ':!STATE-OF-PLAY.md' ':!docs' ':!code')
+  LIST=$(mktemp "$SRC/.pub-list.XXXXXX") && SAVE=$(mktemp "$SRC/.pub-keep.XXXXXX") &&
+    git diff -z --name-only --diff-filter=d "${BASE:-HEAD}" -- "${OURS[@]}" > "$LIST" &&
+    git ls-files -z --others --exclude-standard -- "${OURS[@]}" >> "$LIST" &&
+    tar -cf "$SAVE" --null -T "$LIST" ||
+    { echo "could not set new files aside, not publishing" >&2; exit 1; }
   git reset -q --hard origin/main
+  tar -xf "$SAVE" || { echo "PUT BACK FAILED, new files are in $SAVE" >&2; exit 1; }
+  rm -f "$LIST" "$SAVE"
 fi
 cd "$SRC" || exit 1
 

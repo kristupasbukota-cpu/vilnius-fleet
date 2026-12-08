@@ -975,6 +975,18 @@
   },
   {
    "file": "gtfs.zip",
+   "fingerprint": "c07524dda097b8e8",
+   "downloaded": "2026-12-01T23:40:23+00:00",
+   "url": "https://www.stops.lt/vilnius/vilnius/gtfs.zip",
+   "trips": 20365,
+   "stop_times": 408310,
+   "stops": 1543,
+   "bytes": 3380680,
+   "replaced": "gtfs-20261130.zip",
+   "backfilled": "2026-12-07, from the archived file; the run that installed it was stopped before it could record it"
+  },
+  {
+   "file": "gtfs.zip",
    "fingerprint": "884c5569ed5b124a",
    "downloaded": "2026-12-02T23:44:16+00:00",
    "url": "https://www.stops.lt/vilnius/vilnius/gtfs.zip",
@@ -994,31 +1006,56 @@
    "stops": 1543,
    "bytes": 3385156,
    "replaced": "gtfs-20261202.zip"
+  },
+  {
+   "file": "gtfs.zip",
+   "fingerprint": "b6d08b3296fe2154",
+   "downloaded": "2026-12-04T23:42:13+00:00",
+   "url": "https://www.stops.lt/vilnius/vilnius/gtfs.zip",
+   "trips": 21808,
+   "stop_times": 436336,
+   "stops": 1543,
+   "bytes": 3561940,
+   "replaced": "gtfs-20261203.zip",
+   "backfilled": "2026-12-07, from the archived file; the run that installed it was stopped before it could record it"
+  },
+  {
+   "file": "gtfs.zip",
+   "fingerprint": "611d64cc82c586c7",
+   "downloaded": "2026-12-06T23:44:05+00:00",
+   "url": "https://www.stops.lt/vilnius/vilnius/gtfs.zip",
+   "trips": 21773,
+   "stop_times": 435788,
+   "stops": 1543,
+   "bytes": 3556402,
+   "replaced": "gtfs-20261204.zip",
+   "backfilled": "2026-12-07, from the archived file; the run that installed it was stopped before it could record it"
+  },
+  {
+   "file": "gtfs.zip",
+   "fingerprint": "306e9c97a0d6743e",
+   "downloaded": "2026-12-07T23:44:45+00:00",
+   "url": "https://www.stops.lt/vilnius/vilnius/gtfs.zip",
+   "trips": 20365,
+   "stop_times": 408309,
+   "stops": 1541,
+   "bytes": 3381119,
+   "replaced": "gtfs-20261206.zip"
   }
  ],
- "last_check": "2026-12-03T23:43:03+00:00",
- "last_change": "2026-12-03T23:43:03+00:00",
- "checks": 103,
+ "last_check": "2026-12-07T23:44:45+00:00",
+ "last_change": "2026-12-07T23:44:45+00:00",
+ "checks": 105,
  "failures": 0,
  "match": {
-  "snapshot": "20261203T215657Z.csv.gz",
-  "vehicles_with_trip": 152,
-  "matched": 148,
-  "rate": 97.4,
-  "known_trips": 94935,
-  "measured_minutes_back": 113
+  "snapshot": "20261207T215629Z.csv.gz",
+  "vehicles_with_trip": 159,
+  "matched": 155,
+  "rate": 97.5,
+  "known_trips": 96343,
+  "measured_minutes_back": 108
  },
  "match_history": [
-  {
-   "utc": "2026-10-04T23:43:16+00:00",
-   "rate": 98.7,
-   "vehicles": 152
-  },
-  {
-   "utc": "2026-10-05T23:42:57+00:00",
-   "rate": 96.4,
-   "vehicles": 169
-  },
   {
    "utc": "2026-10-06T23:45:38+00:00",
    "rate": 98.1,
@@ -1308,9 +1345,20 @@
    "utc": "2026-12-03T23:52:51+00:00",
    "rate": 97.4,
    "vehicles": 152
+  },
+  {
+   "utc": "2026-12-07T13:16:55+00:00",
+   "rate": 98.5,
+   "vehicles": 548
+  },
+  {
+   "utc": "2026-12-07T23:46:12+00:00",
+   "rate": 97.5,
+   "vehicles": 159
   }
  ],
  "notes": [
-  "2026-10-04: from 27 September to 3 October every nightly run was killed at its 180 s timeout after installing the new timetable but before writing this file (match_rate listed the whole snapshot archive, over the service's memory limit). 5 versions were added afterwards from their archived files and are marked backfilled. The match-rate history has no entries for those nights."
+  "2026-10-04: from 27 September to 3 October every nightly run was killed at its 180 s timeout after installing the new timetable but before writing this file (match_rate listed the whole snapshot archive, over the service's memory limit). 5 versions were added afterwards from their archived files and are marked backfilled. The match-rate history has no entries for those nights.",
+  "2026-12-07: the runs of 1, 4 and 6 December were killed (timeout or out of memory) after installing a new timetable but before writing this file (listing the snapshot folder took more than the service's memory limit). 3 versions were added afterwards from their archived files and are marked backfilled. The match-rate history has no entries for the failed nights."
  ]
 }

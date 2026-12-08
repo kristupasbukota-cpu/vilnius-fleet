@@ -153,12 +153,20 @@ def match_rate():
     # killed at the 180 s timeout every night, after the new timetable had already
     # been installed but before this state file was written. The lookback below is at
     # most about 12 hours, so two days of names is always enough.
+    #
+    # 7 December 2026: narrowing the glob pattern was not enough. Python 3.9's glob
+    # builds a list of EVERY name in the directory before filtering, so at 965,000
+    # snapshots it still took about 98 MB and the service was killed again. scandir
+    # is read one entry at a time and only the matching names are kept.
     now_utc = datetime.now(timezone.utc)
-    snaps = []
-    for back in (1, 0):
-        day = (now_utc - timedelta(days=back)).strftime("%Y%m%d")
-        snaps += glob.glob(os.path.join(HERE, "snapshots", f"{day}T*.csv.gz"))
-    snaps.sort()
+    days = tuple((now_utc - timedelta(days=back)).strftime("%Y%m%dT") for back in (1, 0))
+    snapdir = os.path.join(HERE, "snapshots")
+    try:
+        with os.scandir(snapdir) as entries:
+            snaps = sorted(e.path for e in entries
+                           if e.name.startswith(days) and e.name.endswith(".csv.gz"))
+    except FileNotFoundError:
+        return None
     if not snaps:
         return None
     known = trip_ids()
