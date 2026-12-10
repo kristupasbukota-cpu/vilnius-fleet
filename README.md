@@ -2,8 +2,8 @@
 
 An independent measurement of how punctual Vilnius buses and trolleybuses are, built
 only from the city's own live GPS feed. A server has saved a copy of the feed about
-every 10 seconds since 15 August 2026: more than 550,000 snapshots of the whole fleet so far.
-Every number here can be rebuilt from the files in this repository.
+every 10 seconds since 15 August 2026: nearly 990,000 snapshots of the whole fleet by 10 December.
+Every finding can be rerun from the files in this repository; `docs/REPRODUCE.md` says how closely each rerun matches the published number (most exactly, four older ones closely).
 
 ## What it has found so far
 

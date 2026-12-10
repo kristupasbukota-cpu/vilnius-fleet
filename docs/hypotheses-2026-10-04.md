@@ -100,7 +100,7 @@ per stop.**
   run at about +3 s per hop against about +8 on Monday to Thursday
   ([morning](morning-settled-2026-09-30.md)).
 - *Test:*
-  - The pupils' autumn holiday, 2 to 8 November, already scheduled.
+  - The pupils' autumn holiday, 2 to 8 November, already scheduled. *(Note, 10 December: the pre-registered test used 3 to 6 November, since 2 November is a public holiday, and was run on 14 November, not 10 November.)*
   - Delay on links near schools against links far from them, with school locations
     from the Ministry of Education's open data.
 - *Refuted if:* the holiday week is as slow as the weeks either side.
@@ -129,7 +129,7 @@ passenger information more accurate.**
 |---|---|---|---|
 | **H5** even spacing | high: minutes per passenger journey | low | yes |
 | H6 terminal stands | medium | very low | yes |
-| H8 school run | high | policy, not money | 10 November |
+| H8 school run | high | policy, not money | 10 November (run 14 November) |
 | H1 inbound lanes | high | medium | partly |
 | H2 signal priority | medium | medium | yes |
 | H3 Lazdynėliai | medium, local | low | yes |
