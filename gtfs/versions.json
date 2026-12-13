@@ -1087,24 +1087,19 @@
    "replaced": "gtfs-20261210.zip"
   }
  ],
- "last_check": "2026-12-11T23:44:16+00:00",
+ "last_check": "2026-12-12T23:45:03+00:00",
  "last_change": "2026-12-11T23:44:16+00:00",
- "checks": 109,
+ "checks": 110,
  "failures": 0,
  "match": {
-  "snapshot": "20261211T220059Z.csv.gz",
-  "vehicles_with_trip": 157,
-  "matched": 154,
-  "rate": 98.1,
+  "snapshot": "20261212T213646Z.csv.gz",
+  "vehicles_with_trip": 160,
+  "matched": 160,
+  "rate": 100.0,
   "known_trips": 100489,
-  "measured_minutes_back": 103
+  "measured_minutes_back": 128
  },
  "match_history": [
-  {
-   "utc": "2026-10-10T23:42:01+00:00",
-   "rate": 96.7,
-   "vehicles": 153
-  },
   {
    "utc": "2026-10-11T23:44:24+00:00",
    "rate": 99.3,
@@ -1399,6 +1394,11 @@
    "utc": "2026-12-11T23:45:49+00:00",
    "rate": 98.1,
    "vehicles": 157
+  },
+  {
+   "utc": "2026-12-12T23:46:28+00:00",
+   "rate": 100.0,
+   "vehicles": 160
   }
  ],
  "notes": [
