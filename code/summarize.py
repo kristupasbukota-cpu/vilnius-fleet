@@ -98,7 +98,10 @@ def median_from_tally(t):
 
 def main():
     st = load_state()
-    files = sorted(glob.glob(os.path.join(HERE, "snapshots", "*.csv.gz")))
+    snapdir = os.path.join(HERE, "snapshots")
+    # os.scandir instead of glob: same result (no dotfiles), far less memory at 1M+ files
+    files = sorted(os.path.join(snapdir, e.name) for e in os.scandir(snapdir)
+                   if e.name.endswith(".csv.gz") and not e.name.startswith("."))
     todo = [p for p in files if os.path.basename(p) > st["last"]]
     if not todo:
         print(f"nothing new since {st['last'] or 'ever'} ({len(files)} on disk)")
