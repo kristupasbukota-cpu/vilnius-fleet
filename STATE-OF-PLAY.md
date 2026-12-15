@@ -5,7 +5,7 @@ from the city's own live GPS feed. No survey, no press release, no operator
 dashboard. Every number here comes from the same file the JUDU journey planner
 reads, polled every 10 seconds since 15 August 2026 and kept.
 
-*Current as of 2 November 2026 (H8 result added 14 November, three-month rerun 29 November and 2 December). The long account of how the instrument was built
+*Current as of 10 December 2026 (status table refreshed 10 December; H8 result added 14 November, three-month rerun 29 November and 2 December, published scripts rechecked from a fresh clone on 10 December). The long account of how the instrument was built
 and why is `docs/state-of-play-2026-08-18.md`; every finding, dated, is listed in
 `docs/README.md`.*
 
@@ -15,15 +15,15 @@ and why is `docs/state-of-play-2026-08-18.md`; every finding, dated, is listed i
 
 | | |
 |---|---|
-| snapshots | 663,508 at the nightly publish on 2 November (00:31 UTC); about 8,520 a day, 98.6% of the 8,640 a 10-second poll allows |
-| span | 15 August to 2 November 2026, 80 days |
-| raw archive | on the box, which is 24% full (83 GB disk) |
+| snapshots | 989,603 on 10 December; about 8,500 a day, 98.6% of the 8,640 a 10-second poll allows. Every day since 5 November is complete |
+| span | 15 August to 10 December 2026, 118 days |
+| raw archive | on the box, which is 46% full (83 GB disk) |
 | complete days exported | 76, 18 August to 1 November; one hole, 76 minutes on the evening of 29 October ([collection gap](docs/collection-gap-2026-10-29.md)) |
 | uptime | restarted twice: a forced reboot after the 29 October freeze, and a planned one on 1 November after security updates (kernel live-patched with Ksplice, glibc and OpenSSL upgraded); the planned one lost no data |
-| timetable versions held | 67, matched to 99.4% of live vehicles |
+| timetable versions held | 98, matched to 98.8% of live vehicles (last night) |
 | warnings | a 9-minute gap in the city's feed on 26 October at 02:06 UTC (the collector kept running), and the 29 October freeze |
 | clock change | 25 and 26 October, the first winter-time days, came through cleanly. See `docs/winter-time-check-2026-10-27.md` |
-| reproducibility | on 29 October every script in `docs/REPRODUCE.md` was rerun from a fresh clone and matched the published numbers |
+| reproducibility | on 10 December every script in `docs/REPRODUCE.md` was rerun from a fresh clone of main; the 13 with saved outputs from 14 November gave identical results, apart from a pandas warning. Four older findings were rebuilt from write-ups and match closely rather than exactly, as `REPRODUCE.md` says. |
 | nightly chain | failed 24 to 26 September, fixed and caught up on 26 September. See `docs/nightly-outage-2026-09-26.md` |
 | timetable refresher | killed at its timeout every night 27 September to 3 October after installing each new timetable, so no version was lost; fixed 4 October. See `docs/timetable-refresher-2026-10-04.md` |
 
@@ -159,9 +159,9 @@ evenly than published ([rerun](docs/rerun-full-archive-2026-11-29.md)).
 ## What is open
 
 - Whether first trips out of the depot really leave early (6.3% read as early), or only join their route mid-way: needs vehicle positions
-- Ten hypotheses for improving the network, written before testing ([hypotheses](docs/hypotheses-2026-10-04.md)). Eight tested: H6 and H8 supported, H9 supported in a modest form, H5 partly, H1 inconclusive, H7 refuted as stated but supported in a narrower form, H3 and H4 refuted ([too many buses?](docs/bus-count-h3-h4-2026-10-30.md)). H2 needs raw positions; H10 needs data that is not collected
+- Ten hypotheses for improving the network, written before testing ([hypotheses](docs/hypotheses-2026-10-04.md)). Eight tested: H6 supported but only just on three months of data, H8 supported on the holiday test but its placebo week also reads supported, so it is not settled; H9 supported in a modest form, H5 partly, H1 inconclusive, H7 refuted as stated but supported in a narrower form, H3 and H4 refuted ([too many buses?](docs/bus-count-h3-h4-2026-10-30.md)). H2 needs raw positions; H10 needs data that is not collected
 - Whether network-wide link rankings include neighbouring links whose timetable errors offset each other, as on bus 32 between Buivydiškės and Sodų st. ([lines 118 and 32](docs/lines-118-32-2026-10-04.md))
-- H8: the morning step is most likely the school run. In the pupils' autumn holiday, 3 to 6 November, the 07:00 to 08:59 delay fell by 7.7 s per hop (95% interval 5.9 to 9.6) to below the summer level, midday did not move, and the fall was larger near schools and on inbound hops. The evening fell too, so this is the holiday week as a whole, parents' trips included ([school holiday](docs/h8-school-holiday-2026-11-14.md)). But the placebo test of 29 November fails: the ordinary week before the holiday shows a 3.6 s fall of the same shape. The pupils' winter holiday is now the test that would settle it
+- H8: the morning step is most likely the school run. In the pupils' autumn holiday, 3 to 6 November, the 07:00 to 08:59 delay fell by 7.7 s per hop (95% interval 5.9 to 9.6) to below the summer level, midday did not move, and the fall was larger near schools and on inbound hops. The evening fell too, so this is the holiday week as a whole, parents' trips included ([school holiday](docs/h8-school-holiday-2026-11-14.md)). But the placebo test of 29 November fails: the ordinary week before the holiday shows a 3.6 s fall of the same shape. The pupils' winter holiday is now the test that would settle it, ideally compared with the spread of ordinary weeks rather than with three weeks, and with Christmas traffic in mind. The pre-registered test used the days 3 to 6 November (the hypothesis text said 2 to 8 November; 2 November is a public holiday) and was run on 14 November
 - Bus 63 runs 2 to 5 minutes over its timetable at every hour. Almost all of it sits in two hops at the Pilaitė end, every day since 18 August, and outbound buses are almost never recorded after Papiškės: most likely an unlisted turn-round or stand rather than a diversion. Settling it needs vehicle positions ([bus 63](docs/bus-63-2026-10-30.md))
 - Repository growth: option B in place from 3 October. Measured on 27 October: 451.6 MiB, growing about 2.5 MiB a day, so 1 GB around mid-June 2027, as predicted. The history rewrite (C) is not chosen ([plan](docs/repo-growth-plan-2026-10-02.md))
 
