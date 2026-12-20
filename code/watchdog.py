@@ -102,6 +102,7 @@ WEATHER_DIR = os.path.join(HERE, "pub", "weather")
 WEATHER_DAYS = range(2, 6)  # 2 to 5 days back
 
 DRY = "--dry" in sys.argv
+FORCE_DISKLOG = "--disklog-now" in sys.argv   # write today's disk-log line now and exit
 NOW = time.time()
 checks = []
 
@@ -338,6 +339,133 @@ st = os.statvfs(HERE)
 disk_pct = round(100 * (1 - st.f_bavail / st.f_blocks))
 if disk_pct > DISK_MAX_PCT:
     add("warn", "disk", f"the filesystem is {disk_pct}% full")
+
+# Added 19 December 2026. Once a day, the first run after 06:00 UTC appends one line to
+# disk-log.csv, so growth can be seen without anyone running du. It never lists or
+# sizes the snapshots folder (about a million files; that has caused out-of-memory
+# kills before): its size is the df delta minus the other columns, worked out by whoever
+# reads the log. Every du runs niced, with a timeout, and a failed measure is logged as -1.
+# A growth alarm reads the same file on every run and needs at least 3 lines to fire.
+DISK_LOG = os.path.join(HERE, "disk-log.csv")
+DISK_LOG_COLS = ("date,utc,fs_used_bytes,fs_free_bytes,weatherbot_db_bytes,"
+                 "weatherbot_wal_bytes,weatherbot_archive_bytes,var_log_bytes,"
+                 "vilnius_no_snapshots_bytes")
+WB_DATA = "/home/opc/polymarket-weather-bot/data"
+DISK_LOG_AFTER_UTC_HOUR = 6
+DISK_FLOOR_BYTES = 15 * 10**9    # the weatherbot stops storing books below 15 GB free
+DISK_FALL_WARN_PER_DAY = 1.5e9   # average fall in free space per day over the last 3 days
+DISK_DAYS_WARN = 45              # projected days left until the floor
+WAL_WARN_BYTES = 2 * 10**9       # the weatherbot WAL normally stays well under this
+
+
+def _fsize(path):
+    try:
+        return os.stat(path).st_size
+    except OSError:
+        return -1
+
+
+def _du(path):
+    out = sh(f"nice -n 19 ionice -c3 du -sxb '{path}' 2>/dev/null | cut -f1", timeout=40)
+    return int(out) if out.isdigit() else -1
+
+
+def disk_log_line():
+    u = datetime.now(timezone.utc)
+    s = os.statvfs("/")
+    used = (s.f_blocks - s.f_bfree) * s.f_frsize
+    free = s.f_bavail * s.f_frsize
+    archive = 0
+    try:
+        with os.scandir(os.path.join(WB_DATA, "archive")) as it:
+            for e in it:
+                if e.is_file(follow_symlinks=False):
+                    archive += e.stat(follow_symlinks=False).st_size
+    except OSError:
+        archive = -1
+    # ~/vilnius without snapshots: files directly in it, plus a niced du of every
+    # other folder. snapshots is skipped by name and never opened.
+    here = 0
+    try:
+        with os.scandir(HERE) as it:
+            for e in it:
+                if e.name == "snapshots":
+                    continue
+                if e.is_dir(follow_symlinks=False):
+                    here += max(_du(e.path), 0)
+                elif e.is_file(follow_symlinks=False):
+                    here += e.stat(follow_symlinks=False).st_size
+    except OSError:
+        here = -1
+    return u, ",".join(str(x) for x in (
+        u.date().isoformat(), u.isoformat(timespec="seconds"), used, free,
+        _fsize(os.path.join(WB_DATA, "weatherbot.sqlite")),
+        _fsize(os.path.join(WB_DATA, "weatherbot.sqlite-wal")),
+        archive, _du("/var/log"), here))
+
+
+def disk_log_rows(path=DISK_LOG):
+    rows = []
+    try:
+        for l in open(path).read().splitlines()[1:]:
+            p = l.split(",")
+            try:
+                rows.append((datetime.fromisoformat(p[0]).date(), int(p[3])))
+            except Exception:
+                pass
+    except OSError:
+        pass
+    return rows
+
+
+def disk_growth_check(path=DISK_LOG):
+    rows = disk_log_rows(path)[-4:]
+    if len(rows) < 3:
+        return
+    (d0, f0), (d1, f1) = rows[0], rows[-1]
+    days = (d1 - d0).days
+    if days <= 0:
+        return
+    fall = (f0 - f1) / days
+    if fall > DISK_FALL_WARN_PER_DAY:
+        add("warn", "disk_growth",
+            f"free space on / fell {fall/1e9:.2f} GB a day over the last {days} days "
+            f"({f0/1e9:.1f} to {f1/1e9:.1f} GB free); the limit is "
+            f"{DISK_FALL_WARN_PER_DAY/1e9:.1f} GB a day")
+    elif fall > 0 and (f1 - DISK_FLOOR_BYTES) / fall < DISK_DAYS_WARN:
+        add("warn", "disk_growth",
+            f"free space on / is {f1/1e9:.1f} GB and falling {fall/1e9:.2f} GB a day: "
+            f"about {max(f1 - DISK_FLOOR_BYTES, 0)/fall:.0f} days to the "
+            f"{DISK_FLOOR_BYTES/1e9:.0f} GB floor, under {DISK_DAYS_WARN}")
+
+
+try:
+    _now = datetime.now(timezone.utc)
+    _have = disk_log_rows()
+    _due = FORCE_DISKLOG or (_now.hour >= DISK_LOG_AFTER_UTC_HOUR and
+                             (not _have or _have[-1][0] != _now.date()))
+    if _due:
+        _u, _line = disk_log_line()
+        if DRY:
+            print("disk-log (dry, not written): " + _line)
+        else:
+            _new = not os.path.exists(DISK_LOG)
+            with open(DISK_LOG, "a") as f:
+                if _new:
+                    f.write(DISK_LOG_COLS + "\n")
+                f.write(_line + "\n")
+            if FORCE_DISKLOG:
+                print(_line)
+    disk_growth_check()
+    _wal = _fsize(os.path.join(WB_DATA, "weatherbot.sqlite-wal"))
+    if _wal > WAL_WARN_BYTES:
+        add("warn", "wal_large",
+            f"the weatherbot WAL file is {_wal/1e9:.2f} GB, over {WAL_WARN_BYTES/1e9:.0f} GB; "
+            f"it is not being checkpointed down")
+except Exception as e:      # a broken log must never stop the heartbeat
+    add("warn", "disk_log_error", f"the daily disk log failed: {e!r}")
+if FORCE_DISKLOG:
+    sys.exit(0)
 
 # The timetable. Its age is the wrong thing to watch: the refresher only stores a
 # copy when the content actually changes, so a city that publishes nothing for three
