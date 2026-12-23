@@ -60,6 +60,8 @@ STAMP = os.path.join(HERE, ".wd_last_restart")
 
 # The collector writes roughly six snapshots a minute and one log line a minute.
 SNAP_MAX_AGE = 300      # measured: no normal gap in the archive comes close
+STATIC_WARN_AGE = 1500   # identical feed data this long outside the quiet window: warn
+STATIC_ALARM_AGE = 3600  # ... and this long: alarm
 LOG_MAX_AGE = 180       # three missed log lines means the loop itself has stopped
 EMPTY_OK_MIN = 45       # the city really does run no buses for a while before dawn
 NIGHTLY_MAX_H = 26      # the summariser runs at 00:20 UTC
@@ -202,9 +204,23 @@ elif snap_age > SNAP_MAX_AGE:
             f"no snapshot for {snap_age:.0f}s, but the collector is still logging "
             f"and reporting {recent_fail} recent failures, so this is the feed")
     elif static:
-        add("ok", "feed_static",
-            f"nothing stored for {snap_age:.0f}s because the feed has not changed; "
-            f"the collector is fetching and discarding duplicates as designed")
+        # Changed 22 December 2026: a frozen feed (identical data, vehicles still listed)
+        # ran 21 h on 17-18 Dec and was logged ok throughout. Only the empty overnight
+        # feed may stay quiet (feed_empty judges that case); anything else static for
+        # 25 min is a warning and for 60 min an alarm.
+        _night = datetime.now(VILNIUS).hour in NIGHT_LOCAL_HOURS and rows_last == 0
+        if not _night and snap_age > STATIC_ALARM_AGE:
+            add("alarm", "feed_frozen",
+                f"the feed has returned identical data for {snap_age/60:.0f} min "
+                f"(newest snapshot {snap_age:.0f}s old, {rows_last} rows)")
+        elif not _night and snap_age > STATIC_WARN_AGE:
+            add("warn", "feed_frozen",
+                f"the feed has returned identical data for {snap_age/60:.0f} min "
+                f"(newest snapshot {snap_age:.0f}s old, {rows_last} rows)")
+        else:
+            add("ok", "feed_static",
+                f"nothing stored for {snap_age:.0f}s because the feed has not changed; "
+                f"the collector is fetching and discarding duplicates as designed")
     else:
         add("warn", "snapshots_stale",
             f"no snapshot for {snap_age:.0f}s with no failures logged")
