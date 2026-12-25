@@ -25,6 +25,10 @@ LOG = os.path.join(HERE, "collector.log")
 INTERVAL = float(sys.argv[1]) if len(sys.argv) > 1 and sys.argv[1][0].isdigit() else 4.0
 SKIP_DUPES = "--all" not in sys.argv
 
+# Give up on a slow connection after 5 s, so one stuck request costs a poll or two, not a minute.
+# If the feed as a whole is slow (3 failures running), wait up to 20 s until it is quick again.
+QUICK, PATIENT = 5, 20
+
 os.makedirs(OUT, exist_ok=True)
 
 
@@ -35,12 +39,13 @@ def log(msg):
 
 def fetch():
     req = urllib.request.Request(URL, headers={"User-Agent": "vilnius-fleet-study/1.0"})
-    with urllib.request.urlopen(req, timeout=20) as r:
+    with urllib.request.urlopen(req, timeout=wait) as r:
         return r.read()
 
 
 log(f"collector start interval={INTERVAL}s dedupe={SKIP_DUPES}")
 fails = 0
+wait = QUICK
 last_hash = None
 kept = dupes = 0
 last_report = time.time()
@@ -50,6 +55,8 @@ while True:
     stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
     try:
         raw = fetch()
+        if time.time() - cycle < QUICK:
+            wait = QUICK
         if len(raw) < 200:
             raise ValueError(f"suspiciously small response: {len(raw)} bytes")
 
@@ -69,6 +76,8 @@ while True:
 
     except Exception as e:
         fails += 1
+        if fails >= 3:
+            wait = PATIENT
         log(f"FAIL {stamp} {type(e).__name__}: {e} (streak={fails})")
         raw = None
 
