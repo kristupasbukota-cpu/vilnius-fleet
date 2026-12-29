@@ -1,0 +1,2 @@
+observationTimeUtc,airTemperature,feelsLikeTemperature,windSpeed,windGust,windDirection,cloudCover,seaLevelPressure,relativeHumidity,precipitation,snowDepth,conditionCode
+2026-12-29 00:00:00,1.5,-2.6,4.2,8,195,100,1000.6,97,0.1,0,light-rain
